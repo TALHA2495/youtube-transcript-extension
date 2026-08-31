@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">📝</div>
+      <h3>YouTube Transcript Extractor</h3>
+    </div>
+    <div id="status" class="status"></div>
+    <div class="transcript-container">
+      <textarea id="transcript" readonly placeholder="Click refresh to extract transcript..."></textarea>
+    </div>
+    <div class="controls">
+      <button id="copyBtn" class="btn-primary">
+        <span class="btn-icon">📋</span>
+        Copy Transcript
+      </button>
+      <button id="refreshBtn" class="btn-secondary">
+        <span class="btn-icon">🔄</span>
+        Refresh
+      </button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
